@@ -16,6 +16,7 @@ Philipp Zumstein (2013): Mash-up for Book Purchasing [Vortrag auf der SWIB'13]. 
 
 Heidrun Wiesenmüller, Frank Scholze und Magnus Pfeffer (2015): Klassifikation international. Bericht über die European Conference on Data Analysis (ECDA) mit integriertem Workshop on Classification and Subject Indexing in Library and Information Science (LIS'2015) in Colchester. _o-bib_, 2(4), 314–20. [10.5282/o-bib/2015H4S314-320](http://doi.org/10.5282/o-bib/2015H4S314-320)
 
-> Ergänzt wurde dies durch den „Online-Report“ von Michael Franke-Meier (Freie Universität Berlin), der in Form einer Prezi-Präsentation interessante Tools und Features aus dem Web demonstrierte. Dazu gehören u.a. ein Unterstützungstool für die Fachreferatsarbeit, das im Rahmen von „malibu“ (Mannheim library utilities) an der UB Mannheim entstanden ist: Bei Eingabe einer ISBN oder einer Identnummer aus einem Bibliotheksverbund ermittelt das System automatisch die bereits vergebenen Sacherschließungsdaten (DDC, RVK, Schlagwörter) in verschiedenen Verbünden sowie weitere Informationen zum Medium.
+> Ergänzt wurde dies durch den [„Online-Report“](http://prezi.com/wtbqfzza1unc/?utm_campaign=share&utm_medium=copy&rc=ex0share) von Michael Franke-Meier (Freie Universität Berlin), der in Form einer Prezi-Präsentation interessante Tools und Features aus dem Web demonstrierte. Dazu gehören u.a. ein Unterstützungstool für die Fachreferatsarbeit, das im Rahmen von „malibu“ (Mannheim library utilities) an der UB Mannheim entstanden ist: Bei Eingabe einer ISBN oder einer Identnummer aus einem Bibliotheksverbund ermittelt das System automatisch die bereits vergebenen Sacherschließungsdaten (DDC, RVK, Schlagwörter) in verschiedenen Verbünden sowie weitere Informationen zum Medium.
 
 ***
+
