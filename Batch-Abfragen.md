@@ -12,15 +12,16 @@ Den ISBN-Parameter kann man dabei natürlich anpassen und für andere Verbünde 
 ## Einbinden von JSON in Tabellenprogramme
 
 Google Spreadsheet kann mit einem [zusätzlichen Skript](https://gist.github.com/chrislkeller/5719258) auch JSON-Daten online holen und parsen:
- 1. Google Spreadsheet erstelle
+ 1. In Google Spreadsheet neue Tabelle erstellen
  2. Tools -> Skripteditor öffnen
- 3. Im Skripteditor das zusätzliche Skript: https://gist.github.com/chrislkeller/5719258 kopieren und benennen.
- 4. ggf im Script Center Menue neu bestätigen
+ 3. Im Skripteditor die bisherigen Zeilen löschen und das zusätzliche Skript: https://github.com/UB-Mannheim/malibu/wiki/Batch-Abfragen hinein kopieren und das Skript als `ImportJSON.gs` benennen.
+ 4. Skripteditor schliessen und zu Google Spreadsheet wieder zurück wechseln und die Tabelle neu laden.
+ 5. Im `Script Center Menu` -> Read Data die Rechte des neuen Skripts bestätigen
 
 Nach diesen Schritten kann man dann etwa mit der folgenden Formel arbeiten:
 
 ```
-=ImportJSON("http://data.bib.uni-mannheim.de/malibu/isbn/swb.php?isbn="&A2&"&format=json"; "/ddc"; "noHeaders")
+=ImportJSON("http://data.bib.uni-mannheim.de/malibu/isbn/swb.php?isbn="&A2&"&format=json"; "/rvk"; "noHeaders")
 ```
 
 Quelle und weitere Informationen: https://medium.com/@paulgambill/how-to-import-json-data-into-google-spreadsheets-in-less-than-5-minutes-a3fede1a014a#.ekvedt3vz
