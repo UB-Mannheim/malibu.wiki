@@ -20,3 +20,10 @@ Heidrun Wiesenmüller, Frank Scholze und Magnus Pfeffer (2015): Klassifikation i
 
 ***
 
+## Erwähnungen
+
+Franke-Maier, M. (2018). Anforderungen an die Qualität der Inhaltserschließung im Spannungsfeld von intellektuell und automatisch erzeugten Metadaten. ABI Technik, 38(4), pp. 327-331. Retrieved 15 Nov. 2018, from doi:10.1515/abitech-2018-4005
+
+> Die Entwicklung assistierender Systeme ist nicht zuletzt deswegen erfolgt, weil gängige Bibliotheksmanagementsysteme nicht in der Lage sind, den Workflow der intellektuellen Inhaltserschließung optimal und effizient zu gestalten. Ob assistierende Systeme, wie z.  B. das Unterstützungstool für Fachreferatsarbeit der UB Mannheim<sup>10</sup>oder der Digitale Assistent von Eurospider,<sup>11</sup> den Workflow besser abbilden, sei dahingestellt. In Zeiten von Wischen, Zoomen und Tippen auf mobilen Endgeräten scheinen mausbasierte Click-Oberflächen in ihrer Usability zumindest strittig.
+
+***
