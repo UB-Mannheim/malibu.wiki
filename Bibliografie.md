@@ -14,16 +14,14 @@ Philipp Zumstein (2013): Mash-up for Book Purchasing [Vortrag auf der SWIB'13]. 
 
 ## Erwähnungen
 
-Heidrun Wiesenmüller, Frank Scholze und Magnus Pfeffer (2015): Klassifikation international. Bericht über die European Conference on Data Analysis (ECDA) mit integriertem Workshop on Classification and Subject Indexing in Library and Information Science (LIS'2015) in Colchester. _o-bib_, 2(4), 314–20. [10.5282/o-bib/2015H4S314-320](http://doi.org/10.5282/o-bib/2015H4S314-320)
+Heidrun Wiesenmüller, Frank Scholze und Magnus Pfeffer (2015): Klassifikation international. Bericht über die European Conference on Data Analysis (ECDA) mit integriertem Workshop on Classification and Subject Indexing in Library and Information Science (LIS'2015) in Colchester. _o-bib_, 2(4), 314–20. http://doi.org/10.5282/o-bib/2015H4S314-320
 
 > Ergänzt wurde dies durch den [„Online-Report“](http://prezi.com/wtbqfzza1unc/?utm_campaign=share&utm_medium=copy&rc=ex0share) von Michael Franke-Meier (Freie Universität Berlin), der in Form einer Prezi-Präsentation interessante Tools und Features aus dem Web demonstrierte. Dazu gehören u.a. ein Unterstützungstool für die Fachreferatsarbeit, das im Rahmen von „malibu“ (Mannheim library utilities) an der UB Mannheim entstanden ist: Bei Eingabe einer ISBN oder einer Identnummer aus einem Bibliotheksverbund ermittelt das System automatisch die bereits vergebenen Sacherschließungsdaten (DDC, RVK, Schlagwörter) in verschiedenen Verbünden sowie weitere Informationen zum Medium.
 
 ***
 
-## Erwähnungen
+Michael Franke-Maier (2018): Anforderungen an die Qualität der Inhaltserschließung im Spannungsfeld von intellektuell und automatisch erzeugten Metadaten. _ABI Technik_, 38(4), 327-331. https://doi.org/10.1515/abitech-2018-4005
 
-Franke-Maier, M. (2018). Anforderungen an die Qualität der Inhaltserschließung im Spannungsfeld von intellektuell und automatisch erzeugten Metadaten. ABI Technik, 38(4), pp. 327-331. Retrieved 15 Nov. 2018, from doi:10.1515/abitech-2018-4005
-
-> Die Entwicklung assistierender Systeme ist nicht zuletzt deswegen erfolgt, weil gängige Bibliotheksmanagementsysteme nicht in der Lage sind, den Workflow der intellektuellen Inhaltserschließung optimal und effizient zu gestalten. Ob assistierende Systeme, wie z.  B. das Unterstützungstool für Fachreferatsarbeit der UB Mannheim<sup>10</sup>oder der Digitale Assistent von Eurospider,<sup>11</sup> den Workflow besser abbilden, sei dahingestellt. In Zeiten von Wischen, Zoomen und Tippen auf mobilen Endgeräten scheinen mausbasierte Click-Oberflächen in ihrer Usability zumindest strittig.
+> Die Entwicklung assistierender Systeme ist nicht zuletzt deswegen erfolgt, weil gängige Bibliotheksmanagementsysteme nicht in der Lage sind, den Workflow der intellektuellen Inhaltserschließung optimal und effizient zu gestalten. Ob assistierende Systeme, wie z.  B. das Unterstützungstool für Fachreferatsarbeit der UB Mannheim<sup>10</sup> oder der Digitale Assistent von Eurospider,<sup>11</sup> den Workflow besser abbilden, sei dahingestellt. In Zeiten von Wischen, Zoomen und Tippen auf mobilen Endgeräten scheinen mausbasierte Click-Oberflächen in ihrer Usability zumindest strittig. [...] Bei assistierenden Systemen stellt sich die Frage, ob sie tatsächlich Mehrwert erzeugen oder nur Substitut für einen nicht funktionierenden Datentausch sind. [...]
 
 ***
