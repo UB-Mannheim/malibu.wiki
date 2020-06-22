@@ -9,7 +9,7 @@ Hier sollen einmal alle bekannten Nachnutzungen von malibu gesammelt werden. Bit
 
 _Nutzen Sie regelmässig malibu? Dann tragen Sie Ihre Institution hier einfach ein und ergänzen Sie gerne auch in Klammer für welche Zwecke Sie malibu genau nutzen oder andere interessante Details der Nachnutzung._
 
-- UB Münster
+- UB Münster (Fachreferate)
 - UB Tübingen
 - Landschaftsverband Westfalen-Lippe
 - Deutsche Nationalbibliothek
