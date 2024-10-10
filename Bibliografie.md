@@ -1,5 +1,14 @@
 ## Hauptreferenzen
 
+Philipp Zumstein (2020): Informationen zu einer ISBN auf einen Blick mit malibu, _netzwerkeln [Blog]_. [https://netzwerkeln.bibliothekswelt.de/2020/12/21/informationen-zu-einer-isbn-auf-einen-blick-mit-malibu/](https://netzwerkeln.bibliothekswelt.de/2020/12/21/informationen-zu-einer-isbn-auf-einen-blick-mit-malibu/)
+
+> [D]rei Anwendungsfälle von malibu für die bibliothekarische Praxis [werden] beschrieben [...]
+> - Anwendungsfall 1: Informationen zu einem neu erschienen Buch
+> - Anwendungsfall 2: RVK-Stellen und Verschlagwortung von einem Titel suchen
+> - Anwendungsfall 3: Bestand von mehreren ISBNs prüfen
+
+***
+
 Nina Balz, Michael Eberl, Irene Schumm, Bernhard Tempel und Philipp Zumstein (2014): Literaturauswahl und -bestellung leichter gemacht! _BIT online_, 17(6), 519–30. [http://www.b-i-t-online.de/heft/2014-06-fachbeitrag-balz.pdf](http://www.b-i-t-online.de/heft/2014-06-fachbeitrag-balz.pdf)
 
 > Im vorliegenden Artikel werden Mehrwertdienste und Unterstützungstools rund um die Literaturauswahl und den Bestellprozess vorgestellt, welche die Bearbeitung von elektronischen Erwerbungsunterlagen vereinfachen. Die vorgestellten Softwarewerkzeuge sind Eigenentwicklungen aus drei Bibliotheken und können durch andere Bibliotheken angepasst sowie nachgenutzt werden. (Zusammenfassung)
